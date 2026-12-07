@@ -5,5 +5,5 @@ tags:
   - visualisation
   - ggseg
 link: https://drmowinckels.io/nhsr-2020/#1
-image: https://www.lifebrain.uio.no/vrtx/decorating/resources/images/logo.png
+image: https://raw.githubusercontent.com/drmowinckels/talks_repo/main/slides/2023.08.25-intpart-ggseg/img/ggseg.png
 ---
