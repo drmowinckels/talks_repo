@@ -7,6 +7,7 @@ tags:
   - R
   - R dev
   - r-universe
+  - ggseg
 link: https://www.youtube.com/watch?v=XDiyAvpo2uk&list=PL9HYL-VRX0oRFZslRGHwHuwea7SvAATHp&index=72
 image: universe.png
 button: "Video"
