@@ -5,5 +5,5 @@ tags:
   - visualisation
   - ggseg
 link: https://drmowinckels.io/CPH_presentation/
-image: https://www.lifebrain.uio.no/vrtx/decorating/resources/images/logo.png
+image: img/ggseg.png
 ---

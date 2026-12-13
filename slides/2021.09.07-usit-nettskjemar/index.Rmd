@@ -3,6 +3,7 @@ title: "Creating and distributing R packages"
 subtitle: "for internal and public use"
 author: "Athanasia Monika Mowinckel"
 date: "07.09.2021"
+image: lcbc_logo_tall.png
 tags:
   - R
   - R-dev
