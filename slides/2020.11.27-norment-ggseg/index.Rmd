@@ -60,8 +60,9 @@ knitr::include_graphics("https://www.sv.uio.no/psi/personer/vit/athanasm/athanas
 ]
 
 ---
-background-image: url(https://www.lifebrain.uio.no/vrtx/decorating/resources/images/logo.png), url(https://www.lifebrain.uio.no/web-banner_rev.jpg), url(https://www.lifebrain.uio.no/vrtx/decorating/resources/images/eu-flag.jpg)
+background-image: url(https://avatars.githubusercontent.com/u/33749879?s=400&v=4), url(https://www.lifebrain.uio.no/web-banner_rev.jpg), url(https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg)
 background-position: 50% 10%, 50% 80%, 90% 10% 
+background-size: 20%, auto, 10%
 
 ---
 
